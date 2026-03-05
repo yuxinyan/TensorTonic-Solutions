@@ -1,0 +1,12 @@
+import numpy as np
+
+def sigmoid(x):
+    """
+    Vectorized sigmoid function.
+    """
+    # Write code here
+    arr = np.asarray(x, dtype=float)  # 自动处理 list / list-in-list
+    return 1/(1+np.exp(-arr))
+    
+    
+    
